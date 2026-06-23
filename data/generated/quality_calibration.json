@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "generated_at": "2026-06-23T11:06:40.002109+00:00",
+    "mode": "mock_demo"
+  },
+  "records": [
+    {
+      "case_id": "HR-2025-06-4821",
+      "original_decision": "restrict_access",
+      "QA_decision": "restrict_access",
+      "agreement": "needs_guidance_update",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4822",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4823",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4824",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4825",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "needs_guidance_update",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4826",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4827",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4828",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4829",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "needs_guidance_update",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4830",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4831",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4832",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4833",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "needs_guidance_update",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4834",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4835",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4836",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4837",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "needs_guidance_update",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4838",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4839",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4840",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4841",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "needs_guidance_update",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4842",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4843",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4844",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "agree",
+      "reviewer": "QA Analyst"
+    },
+    {
+      "case_id": "HR-2025-06-4845",
+      "original_decision": "request_more_verification",
+      "QA_decision": "request_more_verification",
+      "agreement": "needs_guidance_update",
+      "reviewer": "QA Analyst"
+    }
+  ]
+}

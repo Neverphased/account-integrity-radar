@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "enrichment_mode": "MOCK_MODE",
+    "public_sources_used": [],
+    "mock_sources_used": [
+      "Mock Public Registry"
+    ],
+    "generated_at": "2026-06-23T11:06:40.624253+00:00"
+  },
+  "cases": [
+    {
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Northstar AI Solutions Ltd",
+        "matched_name": "Northstar AI Solutions Ltd",
+        "company_number": "14269873",
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Nimbus Retail Group",
+        "matched_name": "Nimbus Retail Group",
+        "company_number": "14270010",
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Vertex Digital Holdings",
+        "matched_name": "Vertex Digital Holdings",
+        "company_number": "14270147",
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Pinnacle Pay Solutions",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Pinnacle Pay Solutions",
+        "matched_name": "Pinnacle Pay Solutions",
+        "company_number": null,
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Bluebridge Media LLC",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Bluebridge Media LLC",
+        "matched_name": "Bluebridge Media LLC",
+        "company_number": null,
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Lumenix Labs",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Lumenix Labs",
+        "matched_name": "Lumenix Labs",
+        "company_number": null,
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Oceanic Imports GmbH",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Oceanic Imports GmbH",
+        "matched_name": "Oceanic Imports GmbH",
+        "company_number": null,
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Pioneer FinTech Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Pioneer FinTech Ltd",
+        "matched_name": "Pioneer FinTech Ltd",
+        "company_number": null,
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Global Supply Partners",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Global Supply Partners",
+        "matched_name": "Global Supply Partners",
+        "company_number": null,
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    },
+    {
+      "organization_name": "Axiom Marketplaces",
+      "telemetry_origin": "mock_demo",
+      "public_registry_enrichment": {
+        "source_name": "Mock Public Registry",
+        "source_type": "public_registry",
+        "fetched_at": "2026-06-23T11:06:40.624253+00:00",
+        "lookup_status": "mock_fallback",
+        "verification_completeness_score": 82,
+        "match_confidence": 90,
+        "submitted_name": "Axiom Marketplaces",
+        "matched_name": "Axiom Marketplaces",
+        "company_number": null,
+        "company_status": "active",
+        "company_type": "fictional_ltd",
+        "jurisdiction": "fictional",
+        "officers_count": 2,
+        "psc_count": 2,
+        "psc_available": true,
+        "filing_history_available": true,
+        "warnings": [
+          "mock registry evidence only",
+          "not a live public company record"
+        ],
+        "raw_snapshot_available": false
+      },
+      "mock_internal_risk_labels_allowed": true
+    }
+  ]
+}

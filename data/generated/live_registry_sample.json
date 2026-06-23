@@ -1,0 +1,10 @@
+{
+  "ok": false,
+  "key_status": {
+    "name": "COMPANIES_HOUSE_API_KEY",
+    "configured": true,
+    "length": 36
+  },
+  "error_code": "auth_rejected",
+  "message": "Companies House rejected the API key. Confirm this is a REST API key and check IP restrictions."
+}

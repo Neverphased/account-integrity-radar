@@ -1,0 +1,612 @@
+{
+  "api_access_signals": [
+    {
+      "id": "api-1",
+      "signal": "Token Sharing",
+      "organization_name": "Northstar AI Solutions Ltd"
+    },
+    {
+      "id": "api-2",
+      "signal": "Token Sharing",
+      "organization_name": "Nimbus Retail Group"
+    },
+    {
+      "id": "api-3",
+      "signal": "Token Sharing",
+      "organization_name": "Vertex Digital Holdings"
+    },
+    {
+      "id": "api-4",
+      "signal": "Token Sharing",
+      "organization_name": "Pinnacle Pay Solutions"
+    },
+    {
+      "id": "api-5",
+      "signal": "Token Sharing",
+      "organization_name": "Bluebridge Media LLC"
+    },
+    {
+      "id": "api-6",
+      "signal": "Token Sharing",
+      "organization_name": "Lumenix Labs"
+    },
+    {
+      "id": "api-7",
+      "signal": "Token Sharing",
+      "organization_name": "Oceanic Imports GmbH"
+    },
+    {
+      "id": "api-8",
+      "signal": "Token Sharing",
+      "organization_name": "Pioneer FinTech Ltd"
+    },
+    {
+      "id": "api-9",
+      "signal": "Token Sharing",
+      "organization_name": "Global Supply Partners"
+    },
+    {
+      "id": "api-10",
+      "signal": "Token Sharing",
+      "organization_name": "Axiom Marketplaces"
+    },
+    {
+      "id": "api-11",
+      "signal": "Token Sharing",
+      "organization_name": "Cedarline Analytics"
+    },
+    {
+      "id": "api-12",
+      "signal": "Token Sharing",
+      "organization_name": "Harbor Metrics"
+    },
+    {
+      "id": "api-13",
+      "signal": "Token Sharing",
+      "organization_name": "Summit Robotics"
+    },
+    {
+      "id": "api-14",
+      "signal": "Token Sharing",
+      "organization_name": "Brightpath Commerce"
+    },
+    {
+      "id": "api-15",
+      "signal": "Token Sharing",
+      "organization_name": "Quartz Ledger"
+    },
+    {
+      "id": "api-16",
+      "signal": "Token Sharing",
+      "organization_name": "Silvergate Studio"
+    },
+    {
+      "id": "api-17",
+      "signal": "Token Sharing",
+      "organization_name": "Mosaic Data Works"
+    },
+    {
+      "id": "api-18",
+      "signal": "Token Sharing",
+      "organization_name": "Evergreen Supply Co."
+    },
+    {
+      "id": "api-19",
+      "signal": "Token Sharing",
+      "organization_name": "Atlas Identity Systems"
+    },
+    {
+      "id": "api-20",
+      "signal": "Token Sharing",
+      "organization_name": "Beacon Cloud Tools"
+    },
+    {
+      "id": "api-21",
+      "signal": "Token Sharing",
+      "organization_name": "Ridgeway Health Tech"
+    },
+    {
+      "id": "api-22",
+      "signal": "Token Sharing",
+      "organization_name": "Kestrel Finance"
+    },
+    {
+      "id": "api-23",
+      "signal": "Token Sharing",
+      "organization_name": "Meridian App Labs"
+    },
+    {
+      "id": "api-24",
+      "signal": "Token Sharing",
+      "organization_name": "Orchid Marketplace"
+    },
+    {
+      "id": "api-25",
+      "signal": "Token Sharing",
+      "organization_name": "Prism Fulfillment"
+    },
+    {
+      "id": "api-26",
+      "signal": "Token Sharing",
+      "organization_name": "Westport Digital"
+    },
+    {
+      "id": "api-27",
+      "signal": "Token Sharing",
+      "organization_name": "Helio Retail Network"
+    },
+    {
+      "id": "api-28",
+      "signal": "Token Sharing",
+      "organization_name": "NovaForge Systems"
+    },
+    {
+      "id": "api-29",
+      "signal": "Token Sharing",
+      "organization_name": "Kepler API Services"
+    },
+    {
+      "id": "api-30",
+      "signal": "Token Sharing",
+      "organization_name": "Trailhead Logistics"
+    }
+  ],
+  "login_signals": [
+    {
+      "id": "login-1",
+      "signal": "Impossible Travel",
+      "organization_name": "Northstar AI Solutions Ltd"
+    },
+    {
+      "id": "login-2",
+      "signal": "Impossible Travel",
+      "organization_name": "Nimbus Retail Group"
+    },
+    {
+      "id": "login-3",
+      "signal": "Impossible Travel",
+      "organization_name": "Vertex Digital Holdings"
+    },
+    {
+      "id": "login-4",
+      "signal": "Impossible Travel",
+      "organization_name": "Pinnacle Pay Solutions"
+    },
+    {
+      "id": "login-5",
+      "signal": "Impossible Travel",
+      "organization_name": "Bluebridge Media LLC"
+    },
+    {
+      "id": "login-6",
+      "signal": "Impossible Travel",
+      "organization_name": "Lumenix Labs"
+    },
+    {
+      "id": "login-7",
+      "signal": "Impossible Travel",
+      "organization_name": "Oceanic Imports GmbH"
+    },
+    {
+      "id": "login-8",
+      "signal": "Impossible Travel",
+      "organization_name": "Pioneer FinTech Ltd"
+    },
+    {
+      "id": "login-9",
+      "signal": "Impossible Travel",
+      "organization_name": "Global Supply Partners"
+    },
+    {
+      "id": "login-10",
+      "signal": "Impossible Travel",
+      "organization_name": "Axiom Marketplaces"
+    },
+    {
+      "id": "login-11",
+      "signal": "Impossible Travel",
+      "organization_name": "Cedarline Analytics"
+    },
+    {
+      "id": "login-12",
+      "signal": "Impossible Travel",
+      "organization_name": "Harbor Metrics"
+    },
+    {
+      "id": "login-13",
+      "signal": "Impossible Travel",
+      "organization_name": "Summit Robotics"
+    },
+    {
+      "id": "login-14",
+      "signal": "Impossible Travel",
+      "organization_name": "Brightpath Commerce"
+    },
+    {
+      "id": "login-15",
+      "signal": "Impossible Travel",
+      "organization_name": "Quartz Ledger"
+    },
+    {
+      "id": "login-16",
+      "signal": "Impossible Travel",
+      "organization_name": "Silvergate Studio"
+    },
+    {
+      "id": "login-17",
+      "signal": "Impossible Travel",
+      "organization_name": "Mosaic Data Works"
+    },
+    {
+      "id": "login-18",
+      "signal": "Impossible Travel",
+      "organization_name": "Evergreen Supply Co."
+    },
+    {
+      "id": "login-19",
+      "signal": "Impossible Travel",
+      "organization_name": "Atlas Identity Systems"
+    },
+    {
+      "id": "login-20",
+      "signal": "Impossible Travel",
+      "organization_name": "Beacon Cloud Tools"
+    },
+    {
+      "id": "login-21",
+      "signal": "Impossible Travel",
+      "organization_name": "Ridgeway Health Tech"
+    },
+    {
+      "id": "login-22",
+      "signal": "Impossible Travel",
+      "organization_name": "Kestrel Finance"
+    },
+    {
+      "id": "login-23",
+      "signal": "Impossible Travel",
+      "organization_name": "Meridian App Labs"
+    },
+    {
+      "id": "login-24",
+      "signal": "Impossible Travel",
+      "organization_name": "Orchid Marketplace"
+    },
+    {
+      "id": "login-25",
+      "signal": "Impossible Travel",
+      "organization_name": "Prism Fulfillment"
+    },
+    {
+      "id": "login-26",
+      "signal": "Impossible Travel",
+      "organization_name": "Westport Digital"
+    },
+    {
+      "id": "login-27",
+      "signal": "Impossible Travel",
+      "organization_name": "Helio Retail Network"
+    },
+    {
+      "id": "login-28",
+      "signal": "Impossible Travel",
+      "organization_name": "NovaForge Systems"
+    },
+    {
+      "id": "login-29",
+      "signal": "Impossible Travel",
+      "organization_name": "Kepler API Services"
+    },
+    {
+      "id": "login-30",
+      "signal": "Impossible Travel",
+      "organization_name": "Trailhead Logistics"
+    }
+  ],
+  "billing_signals": [
+    {
+      "id": "bill-1",
+      "signal": "Payment instrument risk",
+      "organization_name": "Northstar AI Solutions Ltd"
+    },
+    {
+      "id": "bill-2",
+      "signal": "Payment instrument risk",
+      "organization_name": "Nimbus Retail Group"
+    },
+    {
+      "id": "bill-3",
+      "signal": "Payment instrument risk",
+      "organization_name": "Vertex Digital Holdings"
+    },
+    {
+      "id": "bill-4",
+      "signal": "Payment instrument risk",
+      "organization_name": "Pinnacle Pay Solutions"
+    },
+    {
+      "id": "bill-5",
+      "signal": "Payment instrument risk",
+      "organization_name": "Bluebridge Media LLC"
+    },
+    {
+      "id": "bill-6",
+      "signal": "Payment instrument risk",
+      "organization_name": "Lumenix Labs"
+    },
+    {
+      "id": "bill-7",
+      "signal": "Payment instrument risk",
+      "organization_name": "Oceanic Imports GmbH"
+    },
+    {
+      "id": "bill-8",
+      "signal": "Payment instrument risk",
+      "organization_name": "Pioneer FinTech Ltd"
+    },
+    {
+      "id": "bill-9",
+      "signal": "Payment instrument risk",
+      "organization_name": "Global Supply Partners"
+    },
+    {
+      "id": "bill-10",
+      "signal": "Payment instrument risk",
+      "organization_name": "Axiom Marketplaces"
+    },
+    {
+      "id": "bill-11",
+      "signal": "Payment instrument risk",
+      "organization_name": "Cedarline Analytics"
+    },
+    {
+      "id": "bill-12",
+      "signal": "Payment instrument risk",
+      "organization_name": "Harbor Metrics"
+    },
+    {
+      "id": "bill-13",
+      "signal": "Payment instrument risk",
+      "organization_name": "Summit Robotics"
+    },
+    {
+      "id": "bill-14",
+      "signal": "Payment instrument risk",
+      "organization_name": "Brightpath Commerce"
+    },
+    {
+      "id": "bill-15",
+      "signal": "Payment instrument risk",
+      "organization_name": "Quartz Ledger"
+    },
+    {
+      "id": "bill-16",
+      "signal": "Payment instrument risk",
+      "organization_name": "Silvergate Studio"
+    },
+    {
+      "id": "bill-17",
+      "signal": "Payment instrument risk",
+      "organization_name": "Mosaic Data Works"
+    },
+    {
+      "id": "bill-18",
+      "signal": "Payment instrument risk",
+      "organization_name": "Evergreen Supply Co."
+    },
+    {
+      "id": "bill-19",
+      "signal": "Payment instrument risk",
+      "organization_name": "Atlas Identity Systems"
+    },
+    {
+      "id": "bill-20",
+      "signal": "Payment instrument risk",
+      "organization_name": "Beacon Cloud Tools"
+    }
+  ],
+  "verification_documents": [
+    {
+      "id": "doc-1",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-2",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-3",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-4",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-5",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-6",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-7",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-8",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-9",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-10",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-11",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-12",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-13",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-14",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-15",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-16",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-17",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-18",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-19",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    },
+    {
+      "id": "doc-20",
+      "type": "Beneficial Ownership Declaration",
+      "status": "pending"
+    }
+  ],
+  "ownership_structures": [
+    {
+      "id": "own-1",
+      "entity": "Northstar Holdings Ltd",
+      "confidence": 45
+    },
+    {
+      "id": "own-2",
+      "entity": "Nimbus Holdings Ltd",
+      "confidence": 46
+    },
+    {
+      "id": "own-3",
+      "entity": "Vertex Holdings Ltd",
+      "confidence": 47
+    },
+    {
+      "id": "own-4",
+      "entity": "Pinnacle Holdings Ltd",
+      "confidence": 48
+    },
+    {
+      "id": "own-5",
+      "entity": "Bluebridge Holdings Ltd",
+      "confidence": 49
+    },
+    {
+      "id": "own-6",
+      "entity": "Lumenix Holdings Ltd",
+      "confidence": 50
+    },
+    {
+      "id": "own-7",
+      "entity": "Oceanic Holdings Ltd",
+      "confidence": 51
+    },
+    {
+      "id": "own-8",
+      "entity": "Pioneer Holdings Ltd",
+      "confidence": 52
+    },
+    {
+      "id": "own-9",
+      "entity": "Global Holdings Ltd",
+      "confidence": 53
+    },
+    {
+      "id": "own-10",
+      "entity": "Axiom Holdings Ltd",
+      "confidence": 54
+    },
+    {
+      "id": "own-11",
+      "entity": "Cedarline Holdings Ltd",
+      "confidence": 55
+    },
+    {
+      "id": "own-12",
+      "entity": "Harbor Holdings Ltd",
+      "confidence": 56
+    },
+    {
+      "id": "own-13",
+      "entity": "Summit Holdings Ltd",
+      "confidence": 57
+    },
+    {
+      "id": "own-14",
+      "entity": "Brightpath Holdings Ltd",
+      "confidence": 58
+    },
+    {
+      "id": "own-15",
+      "entity": "Quartz Holdings Ltd",
+      "confidence": 59
+    },
+    {
+      "id": "own-16",
+      "entity": "Silvergate Holdings Ltd",
+      "confidence": 60
+    },
+    {
+      "id": "own-17",
+      "entity": "Mosaic Holdings Ltd",
+      "confidence": 61
+    },
+    {
+      "id": "own-18",
+      "entity": "Evergreen Holdings Ltd",
+      "confidence": 62
+    },
+    {
+      "id": "own-19",
+      "entity": "Atlas Holdings Ltd",
+      "confidence": 63
+    },
+    {
+      "id": "own-20",
+      "entity": "Beacon Holdings Ltd",
+      "confidence": 64
+    }
+  ]
+}

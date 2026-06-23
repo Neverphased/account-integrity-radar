@@ -1,0 +1,1683 @@
+{
+  "metadata": {
+    "generated_at": "2026-06-23T11:06:40.002109+00:00",
+    "mode": "mock_demo"
+  },
+  "cases": [
+    {
+      "case_id": "HR-2025-06-4821",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4821-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4821-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "restrict_access",
+      "escalation_partner": "Compliance",
+      "appeal_review": {
+        "appeal_status": "received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "needs_guidance_update"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4822",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4822-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4822-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4823",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4823-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4823-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4824",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4824-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4824-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4825",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4825-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4825-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "needs_guidance_update"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4826",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4826-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4826-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4827",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4827-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4827-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4828",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4828-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4828-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4829",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4829-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4829-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "needs_guidance_update"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4830",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4830-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4830-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4831",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4831-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4831-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4832",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4832-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4832-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4833",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4833-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4833-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "needs_guidance_update"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4834",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4834-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4834-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4835",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4835-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4835-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4836",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4836-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4836-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4837",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4837-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4837-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "needs_guidance_update"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4838",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4838-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4838-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4839",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4839-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4839-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4840",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4840-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4840-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4841",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4841-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4841-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "needs_guidance_update"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4842",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4842-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4842-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4843",
+      "organization_name": "Nimbus Retail Group",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4843-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4843-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4844",
+      "organization_name": "Vertex Digital Holdings",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4844-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4844-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "agree"
+      }
+    },
+    {
+      "case_id": "HR-2025-06-4845",
+      "organization_name": "Northstar AI Solutions Ltd",
+      "telemetry_origin": "mock_demo",
+      "public_registry_evidence_label": "neutral mock registry evidence",
+      "reason_codes": [
+        {
+          "code": "REG_RECENT_INC",
+          "score_impact": 20,
+          "is_mock_signal": true
+        },
+        {
+          "code": "API_SPIKE_POST_ONBOARDING",
+          "score_impact": 15,
+          "is_mock_signal": true
+        },
+        {
+          "code": "LINKED_CLUSTER",
+          "score_impact": 10,
+          "is_mock_signal": true
+        }
+      ],
+      "audit_events": [
+        {
+          "event_id": "HR-2025-06-4845-audit-1",
+          "event_type": "case_created",
+          "reason_codes": [
+            "REG_RECENT_INC"
+          ]
+        },
+        {
+          "event_id": "HR-2025-06-4845-audit-2",
+          "event_type": "decision_recommended",
+          "reason_codes": [
+            "API_SPIKE_POST_ONBOARDING"
+          ]
+        }
+      ],
+      "linked_entities": [
+        {
+          "id": "org",
+          "label": "fictional organization",
+          "is_mock": true
+        },
+        {
+          "id": "ip",
+          "label": "203.0.113[.]0/24",
+          "is_mock": true
+        }
+      ],
+      "linked_entity_edges": [
+        {
+          "source": "org",
+          "target": "ip",
+          "type": "shares_ip_range"
+        }
+      ],
+      "recommended_action": "request_more_verification",
+      "escalation_partner": "Support",
+      "appeal_review": {
+        "appeal_status": "not_received",
+        "audit_event_present": true
+      },
+      "qa_record": {
+        "agreement": "needs_guidance_update"
+      }
+    }
+  ]
+}

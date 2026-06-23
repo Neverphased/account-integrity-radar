@@ -1,0 +1,2 @@
+# Python scripts currently use only the standard library.
+# Keep this file so setup scripts can install future lightweight requirements.

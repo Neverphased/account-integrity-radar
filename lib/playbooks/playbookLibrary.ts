@@ -1,0 +1,177 @@
+import type { Playbook } from "@/lib/phase3/phase3Types";
+
+export const playbookLibrary: Playbook[] = [
+  {
+    playbook_id: "pb-company-legitimacy",
+    name: "Company Legitimacy Review",
+    risk_type: "registry_legitimacy",
+    trigger_conditions: ["newly incorporated company", "domain mismatch", "registry evidence incomplete"],
+    severity: "Medium",
+    owning_team: "Integrity Operations",
+    escalation_partners: ["Support", "Sales", "Compliance"],
+    steps: ["Review registry evidence", "Check domain/email consistency", "Request corporate verification documents", "Record analyst rationale"],
+    customer_comms_guidance: "Ask for verification evidence neutrally and avoid implying wrongdoing.",
+    evidence_required: ["registry profile", "domain ownership evidence", "beneficial ownership document"],
+    exit_criteria: ["company evidence verified", "domain consistency resolved", "reviewer rationale recorded"],
+    automation_opportunities: ["registry completeness checks", "domain/email mismatch alert"]
+  },
+  {
+    playbook_id: "pb-shell-concern",
+    name: "Shell-Company Concern",
+    risk_type: "ownership_structure",
+    trigger_conditions: ["low ownership confidence", "offshore ownership layer", "incomplete PSC data"],
+    severity: "High",
+    owning_team: "Compliance",
+    escalation_partners: ["Legal", "Sales"],
+    steps: ["Collect beneficial ownership documents", "Review ownership chain", "Escalate ambiguous structures", "Hold limit increases pending review"],
+    customer_comms_guidance: "Frame as enhanced due diligence for access expansion.",
+    evidence_required: ["ownership declaration", "director ID status", "registry references"],
+    exit_criteria: ["ownership confidence above threshold", "compliance sign-off"],
+    automation_opportunities: ["ownership evidence completeness scoring"]
+  },
+  {
+    playbook_id: "pb-sanctions",
+    name: "Possible Sanctions Match",
+    risk_type: "compliance_review",
+    trigger_conditions: ["possible screening match", "watchlist needs review"],
+    severity: "Critical",
+    owning_team: "Compliance",
+    escalation_partners: ["Legal"],
+    steps: ["Do not auto-enforce from possible match alone", "Escalate to trained compliance reviewer", "Document screening context", "Apply interim restriction if policy requires"],
+    customer_comms_guidance: "Use compliance-approved language only.",
+    evidence_required: ["screening source", "review notes", "identity disambiguation"],
+    exit_criteria: ["compliance reviewer decision recorded"],
+    automation_opportunities: ["case routing to compliance queue"]
+  },
+  {
+    playbook_id: "pb-api-token-sharing",
+    name: "API Token Sharing",
+    risk_type: "api_abuse",
+    trigger_conditions: ["same token used across geographies", "high privilege scope", "rapid token creation"],
+    severity: "High",
+    owning_team: "Security",
+    escalation_partners: ["Support", "Engineering"],
+    steps: ["Identify affected tokens", "Check token permission scope", "Review usage geography and velocity", "Revoke or rotate token if confirmed", "Notify account owner", "Check linked organizations", "Monitor new token creation for 7 days", "Escalate to Security if repeated or widespread"],
+    customer_comms_guidance: "Explain token hygiene and rotation steps without revealing detection logic.",
+    evidence_required: ["token scope", "usage velocity", "geography summary", "owner notification"],
+    exit_criteria: ["tokens rotated", "usage normalized", "monitoring completed"],
+    automation_opportunities: ["token-scope exposure scoring", "post-rotation monitoring"]
+  },
+  {
+    playbook_id: "pb-credential-compromise",
+    name: "Credential Compromise",
+    risk_type: "account_access",
+    trigger_conditions: ["impossible travel", "MFA failures", "new country sign-in"],
+    severity: "High",
+    owning_team: "Security",
+    escalation_partners: ["Support"],
+    steps: ["Trigger step-up verification", "Review session history", "Revoke active sessions", "Notify owner", "Monitor account access"],
+    customer_comms_guidance: "Use account-protection language and recommend credential hygiene.",
+    evidence_required: ["login timeline", "MFA events", "session revocation record"],
+    exit_criteria: ["owner verified", "sessions clean", "monitoring complete"],
+    automation_opportunities: ["step-up verification routing"]
+  },
+  {
+    playbook_id: "pb-impersonation",
+    name: "Impersonation",
+    risk_type: "impersonation",
+    trigger_conditions: ["brand reuse", "support report", "domain similarity"],
+    severity: "High",
+    owning_team: "Integrity Operations",
+    escalation_partners: ["Legal", "Support"],
+    steps: ["Collect impersonation evidence", "Verify domain ownership", "Review support reports", "Escalate brand risk"],
+    customer_comms_guidance: "Keep communications fact-based and evidence-led.",
+    evidence_required: ["domain evidence", "support ticket", "brand comparison"],
+    exit_criteria: ["identity resolved", "legal/support alignment complete"],
+    automation_opportunities: ["lookalike domain detection"]
+  },
+  {
+    playbook_id: "pb-billing-abuse",
+    name: "Billing Abuse",
+    risk_type: "billing_risk",
+    trigger_conditions: ["payment instrument mismatch", "chargeback velocity", "failed authorization burst"],
+    severity: "Medium",
+    owning_team: "Risk Operations",
+    escalation_partners: ["Billing", "Support"],
+    steps: ["Review payment history", "Check instrument consistency", "Limit access expansion", "Request billing verification"],
+    customer_comms_guidance: "Ask for billing verification without alleging abuse.",
+    evidence_required: ["payment history", "billing owner confirmation"],
+    exit_criteria: ["billing verified", "payment history stable"],
+    automation_opportunities: ["billing maturity gates"]
+  },
+  {
+    playbook_id: "pb-linked-cluster",
+    name: "Linked-Account Cluster",
+    risk_type: "linked_entity",
+    trigger_conditions: ["shared payment method", "shared device", "shared IP range"],
+    severity: "High",
+    owning_team: "Integrity Operations",
+    escalation_partners: ["Security", "Support"],
+    steps: ["Map linked entities", "Identify shared attributes", "Review related cases", "Apply cluster monitoring", "Escalate if repeated"],
+    customer_comms_guidance: "Avoid exposing graph logic in customer communications.",
+    evidence_required: ["graph summary", "shared attribute count", "related case list"],
+    exit_criteria: ["cluster resolved or monitored", "review notes complete"],
+    automation_opportunities: ["linked-entity graph alerts"]
+  },
+  {
+    playbook_id: "pb-enterprise-onboarding",
+    name: "Enterprise Onboarding Escalation",
+    risk_type: "enterprise_review",
+    trigger_conditions: ["enterprise trial", "high revenue impact", "ambiguous signal"],
+    severity: "Medium",
+    owning_team: "Integrity Operations",
+    escalation_partners: ["Sales", "Support", "Compliance"],
+    steps: ["Align with Sales and Support", "Confirm safety requirements", "Set customer comms path", "Do not bypass safety review"],
+    customer_comms_guidance: "Coordinate a clear verification ask with account context.",
+    evidence_required: ["customer tier", "requested access", "risk rationale"],
+    exit_criteria: ["cross-functional alignment", "review decision recorded"],
+    automation_opportunities: ["customer-tier routing"]
+  },
+  {
+    playbook_id: "pb-account-recovery",
+    name: "Account Recovery Abuse",
+    risk_type: "account_access",
+    trigger_conditions: ["repeated recovery attempts", "new device", "support escalation"],
+    severity: "Medium",
+    owning_team: "Support",
+    escalation_partners: ["Security"],
+    steps: ["Verify requester", "Review recovery history", "Block risky recovery path", "Escalate repeated attempts"],
+    customer_comms_guidance: "Use account security language.",
+    evidence_required: ["support ticket", "device summary", "owner verification"],
+    exit_criteria: ["owner verified", "recovery path resolved"],
+    automation_opportunities: ["recovery velocity alert"]
+  },
+  {
+    playbook_id: "pb-api-limit-increase",
+    name: "High-Risk API Limit Increase",
+    risk_type: "api_abuse",
+    trigger_conditions: ["high API limit request", "new company", "incomplete ownership evidence"],
+    severity: "High",
+    owning_team: "Product Risk",
+    escalation_partners: ["Sales", "Engineering"],
+    steps: ["Hold limit increase", "Review usage justification", "Confirm company verification", "Set staged limits"],
+    customer_comms_guidance: "Explain staged access review and required verification.",
+    evidence_required: ["use case", "verification evidence", "usage plan"],
+    exit_criteria: ["verification complete", "usage plan approved"],
+    automation_opportunities: ["staged limit policy"]
+  },
+  {
+    playbook_id: "pb-disposable-admin",
+    name: "Disposable Admin Domain",
+    risk_type: "registry_legitimacy",
+    trigger_conditions: ["admin email uses disposable domain", "domain mismatch"],
+    severity: "Medium",
+    owning_team: "Integrity Operations",
+    escalation_partners: ["Support"],
+    steps: ["Request corporate admin email", "Verify domain ownership", "Restrict admin-sensitive actions until resolved"],
+    customer_comms_guidance: "Request a corporate contact method for verification.",
+    evidence_required: ["corporate email", "domain proof"],
+    exit_criteria: ["corporate admin verified"],
+    automation_opportunities: ["disposable-domain blocklist"]
+  }
+];
+
+export function recommendPlaybooks(reasonCodes: { category: string }[]) {
+  const categories = new Set(reasonCodes.map((code) => code.category));
+  return playbookLibrary.filter((playbook) => categories.has(playbook.risk_type)).slice(0, 3);
+}

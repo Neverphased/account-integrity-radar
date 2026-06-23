@@ -1,0 +1,34 @@
+{
+  "description": "Localhost-first fictional seed data. The app expands this into 50 organizations, 100 integrity cases, 12 weekly summaries, and signal datasets.",
+  "fictionalOrganizations": [
+    {
+      "name": "Northstar AI Solutions Ltd",
+      "registry_lookup": {
+        "source": "mock_registry",
+        "company_number": "14269873"
+      }
+    },
+    {
+      "name": "Nimbus Retail Group",
+      "registry_lookup": {
+        "source": "mock_registry",
+        "company_number": "14270010"
+      }
+    },
+    {
+      "name": "Vertex Digital Holdings",
+      "registry_lookup": {
+        "source": "mock_registry",
+        "company_number": "14270147"
+      }
+    },
+    "Pinnacle Pay Solutions",
+    "Bluebridge Media LLC",
+    "Lumenix Labs",
+    "Oceanic Imports GmbH",
+    "Pioneer FinTech Ltd",
+    "Global Supply Partners",
+    "Axiom Marketplaces"
+  ],
+  "defangingPolicy": "Suspicious domains and URLs are rendered as defanged text only."
+}

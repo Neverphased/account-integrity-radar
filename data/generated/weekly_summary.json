@@ -1,0 +1,86 @@
+[
+  {
+    "week_start": "2026-04-07T11:06:40.088088+00:00",
+    "accounts_reviewed": 920000,
+    "organizations_reviewed": 12700,
+    "high_risk_organizations": 260,
+    "escalated_cases": 120
+  },
+  {
+    "week_start": "2026-04-14T11:06:40.088088+00:00",
+    "accounts_reviewed": 949800,
+    "organizations_reviewed": 13248,
+    "high_risk_organizations": 274,
+    "escalated_cases": 130
+  },
+  {
+    "week_start": "2026-04-21T11:06:40.088088+00:00",
+    "accounts_reviewed": 979600,
+    "organizations_reviewed": 13796,
+    "high_risk_organizations": 288,
+    "escalated_cases": 140
+  },
+  {
+    "week_start": "2026-04-28T11:06:40.088088+00:00",
+    "accounts_reviewed": 1009400,
+    "organizations_reviewed": 14344,
+    "high_risk_organizations": 302,
+    "escalated_cases": 150
+  },
+  {
+    "week_start": "2026-05-05T11:06:40.088088+00:00",
+    "accounts_reviewed": 1039200,
+    "organizations_reviewed": 14892,
+    "high_risk_organizations": 316,
+    "escalated_cases": 160
+  },
+  {
+    "week_start": "2026-05-12T11:06:40.088088+00:00",
+    "accounts_reviewed": 1069000,
+    "organizations_reviewed": 15440,
+    "high_risk_organizations": 330,
+    "escalated_cases": 170
+  },
+  {
+    "week_start": "2026-05-19T11:06:40.088088+00:00",
+    "accounts_reviewed": 1098800,
+    "organizations_reviewed": 15988,
+    "high_risk_organizations": 344,
+    "escalated_cases": 180
+  },
+  {
+    "week_start": "2026-05-26T11:06:40.088088+00:00",
+    "accounts_reviewed": 1128600,
+    "organizations_reviewed": 16536,
+    "high_risk_organizations": 358,
+    "escalated_cases": 190
+  },
+  {
+    "week_start": "2026-06-02T11:06:40.088088+00:00",
+    "accounts_reviewed": 1158400,
+    "organizations_reviewed": 17084,
+    "high_risk_organizations": 372,
+    "escalated_cases": 200
+  },
+  {
+    "week_start": "2026-06-09T11:06:40.088088+00:00",
+    "accounts_reviewed": 1188200,
+    "organizations_reviewed": 17632,
+    "high_risk_organizations": 386,
+    "escalated_cases": 210
+  },
+  {
+    "week_start": "2026-06-16T11:06:40.088088+00:00",
+    "accounts_reviewed": 1218000,
+    "organizations_reviewed": 18180,
+    "high_risk_organizations": 400,
+    "escalated_cases": 220
+  },
+  {
+    "week_start": "2026-06-23T11:06:40.088088+00:00",
+    "accounts_reviewed": 1247800,
+    "organizations_reviewed": 18728,
+    "high_risk_organizations": 414,
+    "escalated_cases": 230
+  }
+]

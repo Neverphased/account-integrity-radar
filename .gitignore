@@ -1,0 +1,16 @@
+.next/
+node_modules/
+.tools/
+.env
+.env.local
+.env*.local
+.env.*.local
+.venv/
+.python-command
+.vercel/
+__pycache__/
+*.pyc
+data/generated/registry_fixtures/*.json
+tsconfig.tsbuildinfo
+*.log
+*.zip

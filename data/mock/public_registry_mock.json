@@ -1,0 +1,25 @@
+{
+  "description": "Safe mock public registry enrichment for localhost mode. All organizations are fictional.",
+  "source_name": "Mock Public Registry",
+  "source_type": "public_registry",
+  "lookup_status": "mock_fallback",
+  "warnings": [
+    "mock registry evidence only",
+    "not a live public company record"
+  ],
+  "fixtures": [
+    {
+      "submitted_name": "Northstar AI Solutions Ltd",
+      "matched_name": "Northstar AI Solutions Ltd",
+      "company_number": "14269873",
+      "company_status": "active",
+      "company_type": "ltd",
+      "jurisdiction": "fictional",
+      "officers_count": 2,
+      "psc_count": 2,
+      "filing_history_available": true,
+      "verification_completeness_score": 82,
+      "match_confidence": 92
+    }
+  ]
+}
