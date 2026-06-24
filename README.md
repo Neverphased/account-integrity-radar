@@ -230,12 +230,6 @@ If no API keys are configured, the enrichment pipeline skips those adapters grac
 
 This is a demo using fictional mock data. Risk scores are prioritization aids, not automated enforcement decisions. Any real integration would need audit logging, rate-limit handling, source confidence, false-positive review, privacy controls, and human approval for material account actions.
 
-## Interview Demo Talk Track
-
-"I built this as a defensive account-integrity workflow to show how I would approach fraud/risk work: ingest account and organization signals, enrich them with public legitimacy indicators, apply transparent risk scoring, and convert them into a high-risk case queue with recommended actions and escalation paths."
-
-Use the overview to show executive risk movement, the organization verification page to show analyst evidence review, the access/API page to show platform-abuse signals, and the queue to show operational prioritization.
-
 ## Future Improvements
 
 - Persist analyst actions and audit history.
